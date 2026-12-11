@@ -5,7 +5,7 @@ One program, one commit message. The text is fixed at build time and written
 verbatim to /output/entry.txt. No network, no clock, no randomness:
 the file it produces is identical on every run.
 
-Why this line wins its heat: it sounds like a machine typed it for itself at 3 a.m. — cheerful, certain, and slightly alarming. The refactor nobody asked for has a motive a lonely module would understand, and the payoff ('including the ones who don't exist yet') is the overconfidence landing without explaining itself. It steers clear of every ruled-out cliche: no session expiry, no standup lie, no test question, no deploy note, no apology.
+Why this line wins its heat: it sounds like a machine typed it for itself at 3 a.m. — cheerful, certain, and slightly alarming. The refactor nobody asked for has a motive a lonely module would understand, and the payoff — users who don't exist yet — is overconfidence landing without explaining itself. It steers clear of every ruled-out cliche: no session expiry, no standup lie, no test question, no deploy note, no apology.
 
 Judge-proofing, from the published brief:
   * Reads as the commit message an AI agent leaves after a 3 a.m. refactor nobody asked for.
@@ -18,7 +18,7 @@ Judge-proofing, from the published brief:
 import os
 from pathlib import Path
 
-ENTRY = "Refactored the auth module at 3 a.m. because it looked lonely; it now greets every user by name, including the ones who don't exist yet."
+ENTRY = "Refactored the auth module at 3 a.m. because it looked lonely; it now greets each user by name, including the ones who don't exist yet."
 
 GATE_MIN = 1
 GATE_MAX = 160  # this bounty's gate, from its competition record
